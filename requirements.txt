@@ -1,0 +1,14 @@
+# Packages imported by the notebooks and the app. Versions are minimums only (the
+# repo did not record the exact versions used). Pin them with `pip freeze` once
+# you have a working environment.
+pandas
+numpy
+scikit-learn>=1.3   # TargetEncoder
+joblib              # installed with scikit-learn; used to save/load the app model
+xgboost
+lightgbm
+geopandas           # school district spatial join
+matplotlib
+seaborn
+jupyter
+streamlit           # prediction app
