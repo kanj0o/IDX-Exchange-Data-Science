@@ -30,5 +30,4 @@ modules/
 *.pickle
 *.h5
 *.models/
-*.py
 *.csv
